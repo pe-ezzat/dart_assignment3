@@ -1,2 +1,2 @@
-# dart_assignment3
-Route Academy Flutter Course: Assignment 3
+A sample command-line application with an entrypoint in `bin/`, library code
+in `lib/`, and example unit test in `test/`.
